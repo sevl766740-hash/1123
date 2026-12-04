@@ -17,7 +17,7 @@ jobs:
 
       - name: Unpack project
         shell: pwsh
-        run: Expand-Archive -Path ai-client-data-layer-v0..1.zip -DestinationPath probe -Force
+        run: Expand-Archive -Path ai-client-data-layer-v0.2.1.zip -DestinationPath probe -Force
 
       - name: Install
         working-directory: probe
